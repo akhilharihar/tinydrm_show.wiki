@@ -1,5 +1,3 @@
-# Testing DRM display
-
 You can use modetest tool to display a test image. 
 
 ### Install
