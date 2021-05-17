@@ -1,4 +1,4 @@
-To display terminal for current session:
+To display terminal for current login session:
 
 ```shell
 pi@raspberrypi:~ $ con2fbmap 1 1
