@@ -1,6 +1,7 @@
-You can use modetest tool to display a test image. 
+Using modetest tool to display a test image.
 
 ### Install
+
 ```shell
 pi@raspberrypi:~ $ sudo apt install libdrm-tests
 ```
@@ -38,6 +39,9 @@ failed to set gamma: Function not implemented
 freq: 2.47Hz
 freq: 2.48Hz
 ```
+
+Output on display:
+
 ![](https://i.imgur.com/in50lFH.gif)
 
-Hit ctrl + c on terminal to stop.
+Hit ctrl + c in terminal to stop.
