@@ -1,4 +1,4 @@
-A DRI library specific to your controller is required if you want to run an application based on opengl es or Qt for Embedded Linux without an xserver. If a file with name in `<your_driver_name>_dri.so` format exists in `/usr/lib/arm-linux-gnueabihf/dri/`, you need not proceed with the DRI library compilation and can directly use QT eglfs or opengl ES application.
+A DRI library specific to your controller is required if you want to run an application based on opengl es or Qt for Embedded Linux without an xserver. If a file with name `<your_driver_name>_dri.so` format exists in `/usr/lib/arm-linux-gnueabihf/dri/`, you need not proceed with the DRI library compilation and can directly use QT eglfs or opengl ES application.
 
 1. Enable source code repository by uncommenting deb-src line in `/etc/apt/sources.list`. Then run:
 2. Update apt cache and install mesa build dependencies.
